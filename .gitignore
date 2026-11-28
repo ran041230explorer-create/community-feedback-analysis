@@ -1,0 +1,18 @@
+# collected data and intermediate outputs may contain personal information
+work/
+**/dataset.json
+**/raw_posts.json
+**/raw_comments.json
+**/removed_posts.json
+**/coded.jsonl
+**/stats.json
+**/collection_stats.json
+**/written.json
+**/payload_*.json
+**/ledger_schema.json
+**/notion/
+
+# python
+__pycache__/
+*.pyc
+.venv/
