@@ -4,6 +4,9 @@
 
 Turn scattered posts, comments and complaints into an evidence-backed report you can take straight into a meeting.
 
+> **已经完整跑过一次。** [examples/ai-agent-community-2026q3](examples/ai-agent-community-2026q3) 是一份真实案例：某 AI 智能体产品的 Reddit 社区，2026 年 9–11 月，839 条帖子、5,677 条评论、251 位作者。台账、10 页报告、三张图都在，产品名与个人信息已脱敏。你可以先看结果，再决定要不要用。
+
+
 ---
 
 ## 中文
@@ -18,6 +21,17 @@ Turn scattered posts, comments and complaints into an evidence-backed report you
 4. **写成报告**——先给框架，确认后写正文：几条带数字的核心判断、四到六个发现、优先级排序、下一步动作，以及一篇可以直接发布的社区回应草稿。
 
 整个过程由 Manus 自动完成，人负责判断：定分类、看框架、改结论。
+
+### 跑出来是什么样
+
+案例里有三个结论，能说明这套方法在解决什么：
+
+- **功能恢复之后，抱怨反而更多。** 聊天模式相关帖 351 条，其中 272 条（77%）发生在功能恢复之后，92% 是负面。用户不满的对象，从"你把功能拿走了"变成了"为什么用一次这么贵"。
+- **声量最大的议题，不一定覆盖最多的人。** 聊天模式有 351 帖，只来自 45 位作者，前 4 位就发了 135 帖；计费与额度只有 113 帖，却来自 67 位作者。按帖子数排优先级，会被少数高频用户牵着走。
+- **回复率断崖，但断得不均匀。** 官方回复率从 9 月的 56.3% 掉到 11 月的 2.6%，可故障和退款帖约一半有人回复，政策类只有 3.4%。团队不是不回，是遇到需要统一口径的问题时没法回。
+
+完整报告见 [examples/ai-agent-community-2026q3/report.pdf](examples/ai-agent-community-2026q3/report.pdf)。
+
 
 ### 能用在什么地方
 
@@ -151,6 +165,8 @@ Requires Python 3, `openai` and `matplotlib`. Collection uses a public archive a
 ```
 community-feedback-analysis/              仓库根目录 / repository root
 ├── README.md                             本文件 / this file
+├── examples/                             真实案例 / a real run
+│   └── ai-agent-community-2026q3/        839 条帖子、报告、台账、图表
 └── community-feedback-analysis/          技能本体 / the workflow itself
     ├── SKILL.md                          给 AI 读的操作说明 / operating instructions for the agent
     ├── scripts/                          自动化脚本 / automation scripts
